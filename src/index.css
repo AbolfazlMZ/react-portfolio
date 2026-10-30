@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Fira Code";
+  src: url("./assets/fonts/FiraCode-VariableFont.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --primary-color: 199 120 221;
+  --secondary-color: 171 178 191;
+
+  --bg-color: #282c33;
+  --light-color: #fff;
+}
+
+@theme {
+  --color-primary: rgb(var(--primary-color));
+  --color-primary-transparent: rgb(var(--primary-color) / 20%);
+
+  --color-secondary: rgb(var(--secondary-color));
+  --color-secondary-transparent: rgb(var(--secondary-color) / 20%);
+
+  --color-background: var(--bg-color);
+
+  --font-fira-code: "Fira Code", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    direction: ltr;
+  }
+
+  body {
+    min-height: 100dvh;
+    font-family: var(--font-fira-code);
+    overflow-x: clip;
+    background-color: var(--color-background);
+  }
+}
