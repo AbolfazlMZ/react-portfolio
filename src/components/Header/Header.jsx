@@ -30,7 +30,7 @@ function Header() {
         <nav>
           <ul
             className={clsx(
-              "absolute z-40 md:static top-[57px] left-0 flex flex-col md:flex-row gap-8 md:gap-8 w-full h-[calc(100dvh-57px)] md:h-auto bg-background px-4 pt-20 md:pt-0 transition-transform duration-300",
+              "absolute z-40 md:static top-[57px] left-0 flex flex-col md:flex-row gap-8 md:gap-8 w-full h-[calc(100dvh-57px)] md:h-auto bg-background px-4 pt-20 md:pt-0 transition-transform duration-300 overflow-y-auto md:overflow-visible",
               isOpen ? "translate-x-0" : "-translate-x-full md:translate-x-0",
             )}
           >
@@ -53,7 +53,7 @@ function Header() {
               </li>
             ))}
 
-            <div className="absolute bottom-16 right-0 left-0 flex justify-center gap-8">
+            <div className="mt-40 mb-4 flex justify-center gap-8 md:hidden">
               <a href="#" className="cursor-pointer">
                 <Telegram className="size-16 text-secondary transition-colors duration-300 hover:text-white" />
               </a>

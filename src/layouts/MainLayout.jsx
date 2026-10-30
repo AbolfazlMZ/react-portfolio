@@ -8,7 +8,7 @@ function MainLayout() {
 
       <Header />
 
-      <main>
+      <main className="px-4 md:container md:px-[5%] lg:px-[10%]">
         <Outlet />
       </main>
 
