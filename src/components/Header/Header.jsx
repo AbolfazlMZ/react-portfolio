@@ -21,10 +21,10 @@ function Header() {
 
   return (
     <header className="sticky top-0 right-0 z-50 w-full bg-background border-b border-white/5">
-      <div className="md:container md:px-[5%] lg:px-[10%] flex justify-between items-center p-4">
+      <div className="md:container md:px-[5%] flex justify-between items-center p-4">
         <Link to="/home" className="flex items-center gap-2 font-bold">
           <img src={icon} alt="Icon" className="size-4" />
-          <span>SoufiLearn</span>
+          <h1>SoufiLearn</h1>
         </Link>
 
         <nav>
