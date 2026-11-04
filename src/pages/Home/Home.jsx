@@ -25,7 +25,7 @@ function Home() {
           />
 
           <p className="font-medium text-sm text-center sm:text-xl">
-            Where learning is more interesting than fun.
+            Where curiosity turns every challenge into an exciting discovery
           </p>
 
           <img

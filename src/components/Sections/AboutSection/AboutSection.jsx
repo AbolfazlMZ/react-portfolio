@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 
-import aboutImage from "../../../assets/images/about-image.png";
+import aboutImage from "../../../assets/images/hero-image.png";
 import dotShape from "../../../assets/images/dots-shape.png";
 
 function AboutSection({ isPage }) {
@@ -8,13 +8,13 @@ function AboutSection({ isPage }) {
     <div className="flex flex-col gap-12 items-center md:flex-row md:justify-between md:gap-8 ">
       <div className="h-1/2 md:h-auto md:w-1/2">
         <p className="text-secondary">
-          Hello, i’m Soufi! Founder of Soufi Learn. <br /> <br />
-          At Sufi Learn, we believe learning should be fun, practical, and
-          inspiring. Our mission is to empower students and aspiring programmers
-          with high-quality, project-based education that blends theory with
-          real-world application. From HTML and CSS to JavaScript and beyond, we
-          provide step-by-step guidance, practical examples, and a supportive
-          community to help learners succeed.
+          Hello, welcome to a world of creativity and endless possibilities!{" "}
+          <br /> <br />
+          Every great journey begins with curiosity. Here, we turn ideas into
+          skills through hands-on projects, interactive lessons, and practical
+          coding experiences. From the basics of web design to modern
+          programming techniques, discover new ways to create, experiment, and
+          bring your ideas to life.
         </p>
 
         {!isPage && (

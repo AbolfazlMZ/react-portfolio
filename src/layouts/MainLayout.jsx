@@ -2,6 +2,7 @@ import { Outlet, ScrollRestoration } from "react-router";
 
 import Header from "../components/Header/Header";
 import Footer from "../components/Footer/Footer";
+import BackToTopButton from "../components/BackToTopButton/BackToTopButton";
 
 function MainLayout() {
   return (
@@ -15,6 +16,8 @@ function MainLayout() {
       </main>
 
       <Footer />
+
+      <BackToTopButton />
     </>
   );
 }

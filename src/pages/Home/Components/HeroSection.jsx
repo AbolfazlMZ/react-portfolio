@@ -8,13 +8,13 @@ function HeroSection() {
     <>
       <div className="h-1/2 md:h-auto flex flex-col items-start gap-16 md:gap-8 md:w-1/2">
         <h2 className="text-3xl lg:text-4xl font-semibold">
-          Soufi is a <span className="text-primary">teacher</span> <br /> and{" "}
-          <span className="text-primary">front-end developer</span>
+          <span className="text-primary">Creative</span> ideas shape modern
+          digital experiences
         </h2>
 
         <p className="text-secondary">
-          Focuses on teaching front-end programming languages and shows you how
-          it’s done with fun!
+          Turn bold ideas into beautiful experiences, one line of code at a
+          time!
         </p>
 
         <Link
@@ -51,8 +51,9 @@ function HeroSection() {
             <div className="size-4 bg-primary md:hidden" />
 
             <p className="font-medium md:text-center">
-              Currently working on{" "}
-              <span className="font-semibold text-white">Portfolio</span>
+              Currently building{" "}
+              <span className="font-semibold text-white">creative</span>{" "}
+              projects
             </p>
           </div>
         </div>

@@ -5,7 +5,7 @@ function LogoBrand() {
   return (
     <Link to="/home" className="flex items-center gap-2 font-bold">
       <img src={icon} alt="Icon" className="size-4" />
-      <h1>SoufiLearn</h1>
+      <h1>AbolfazlMZ</h1>
     </Link>
   );
 }
