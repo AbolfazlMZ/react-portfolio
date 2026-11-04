@@ -19,7 +19,7 @@ function HeroSection() {
 
         <Link
           to="/contact"
-          className="hidden md:inline-block px-4 py-2 border border-primary cursor-pointer font-medium transition-colors duration-300 hover:bg-primary/20"
+          className="hidden md:inline-block px-4 py-2 border border-primary bg-background cursor-pointer font-medium transition-colors duration-300 hover:bg-primary/20"
         >
           Contact me!!
         </Link>

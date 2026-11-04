@@ -1,16 +1,10 @@
-import { Link, NavLink } from "react-router";
+import { NavLink } from "react-router";
+import { useState } from "react";
 import { Github, Linkedin, Menu, Telegram, X } from "@boxicons/react";
 import clsx from "clsx";
 
-import icon from "../../assets/images/icon.svg";
-import { useState } from "react";
-
-const navLinks = [
-  { to: "/home", label: "home" },
-  { to: "/projects", label: "projects" },
-  { to: "/about", label: "about-me" },
-  { to: "/contact", label: "contact" },
-];
+import { navLinks } from "../../services/services";
+import LogoBrand from "../LogoBrand/LogoBrand";
 
 function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -22,10 +16,7 @@ function Header() {
   return (
     <header className="sticky top-0 right-0 z-50 w-full bg-background border-b border-white/5">
       <div className="md:container md:px-[5%] flex justify-between items-center p-4">
-        <Link to="/home" className="flex items-center gap-2 font-bold">
-          <img src={icon} alt="Icon" className="size-4" />
-          <h1>SoufiLearn</h1>
-        </Link>
+        <LogoBrand />
 
         <nav>
           <ul
@@ -35,7 +26,7 @@ function Header() {
             )}
           >
             {navLinks.map(({ to, label }) => (
-              <li>
+              <li key={label}>
                 <NavLink
                   to={to}
                   end

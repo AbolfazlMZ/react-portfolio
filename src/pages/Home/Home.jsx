@@ -1,9 +1,17 @@
 import HeroSection from "./Components/HeroSection";
 import doubleQuotation from "../../assets/images/double-quotation.png";
+import ProjectsSection from "../../components/Sections/ProjectsSection/ProjectsSection";
+import SectionTitle from "../../components/SectionTitle/SectionTitle";
+import ContactSection from "../../components/Sections/ContactSection/ContactSection";
+import AboutSection from "../../components/Sections/AboutSection/AboutSection";
+
+import { projectsList } from "../../services/services";
 
 function Home() {
   return (
     <>
+      <title>Portfolio | Home</title>
+
       <section className="w-full min-h-[calc(100dvh-57px)] flex flex-col md:flex-row md:items-center md:justify-between gap-8 pt-8">
         <HeroSection />
       </section>
@@ -27,6 +35,27 @@ function Home() {
           />
         </div>
       </div>
+
+      <section className="my-13 md:my-24">
+        <SectionTitle
+          sectionTitle="projects"
+          link={{ label: "View all ~~>", to: "/projects" }}
+        />
+
+        <ProjectsSection projectsList={projectsList.slice(0, 4)} />
+      </section>
+
+      <section className="my-13 md:my-24">
+        <SectionTitle sectionTitle="about-me" />
+
+        <AboutSection isPage={false} />
+      </section>
+
+      <section className="my-13 md:my-24">
+        <SectionTitle sectionTitle="contact" />
+
+        <ContactSection />
+      </section>
     </>
   );
 }

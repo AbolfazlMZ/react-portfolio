@@ -1,5 +1,7 @@
 import { Outlet, ScrollRestoration } from "react-router";
+
 import Header from "../components/Header/Header";
+import Footer from "../components/Footer/Footer";
 
 function MainLayout() {
   return (
@@ -12,7 +14,7 @@ function MainLayout() {
         <Outlet />
       </main>
 
-      {/* <Footer /> */}
+      <Footer />
     </>
   );
 }
