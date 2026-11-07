@@ -35,6 +35,7 @@ function ProjectCard({ project }) {
                   ? "border-primary hover:bg-primary/20"
                   : "border-secondary hover:bg-secondary/20",
               )}
+              onClick={(e) => e.preventDefault()}
             >
               {button.label}
             </a>

@@ -18,6 +18,7 @@ function ContactSection() {
             <a
               href="#"
               className="flex gap-2 transition-[color,translate] duration-300 hover:translate-x-1 text-secondary hover:text-white"
+              onClick={(e) => e.preventDefault()}
             >
               <Telegram />
               <span>@test</span>
@@ -26,6 +27,7 @@ function ContactSection() {
             <a
               href="#"
               className="flex gap-2 transition-[color,translate] duration-300 hover:translate-x-1 text-secondary hover:text-white"
+              onClick={(e) => e.preventDefault()}
             >
               <Github />
               <span>test</span>
@@ -34,6 +36,7 @@ function ContactSection() {
             <a
               href="#"
               className="flex gap-2 transition-[color,translate] duration-300 hover:translate-x-1 text-secondary hover:text-white"
+              onClick={(e) => e.preventDefault()}
             >
               <Gmail />
               <span>test@gmail.com</span>
