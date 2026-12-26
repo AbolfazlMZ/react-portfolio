@@ -10,7 +10,7 @@ function NotFound() {
         <p className="text-xs font-medium uppercase tracking-[0.2em] text-primary">
           Error 404
         </p>
-        <h1 className="mt-4 text-7xl font-bold tracking-tight md:text-9xl">404</h1>
+        <h1 className="mt-4 text-7xl font-bold tracking-tight md:text-8xl lg:text-9xl">404</h1>
         <p className="mt-4 max-w-md text-secondary">
           Sorry, the page you are looking for does not exist or has been moved.
         </p>

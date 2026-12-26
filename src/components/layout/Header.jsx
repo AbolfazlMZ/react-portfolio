@@ -57,7 +57,7 @@ function Header() {
         <div className="container-x flex h-16 items-center justify-between gap-4">
           <Logo onClick={handleLogoClick} />
 
-          <nav aria-label="Primary" className="hidden md:block">
+          <nav aria-label="Primary" className="hidden lg:block">
             <ul className="flex items-center gap-1 rounded-full border border-white/10 bg-white/3 p-1">
               {navLinks.map(({ to, label }) => {
                 const Icon = navIcons[to];
@@ -87,7 +87,7 @@ function Header() {
 
           <Link
             to="/contact"
-            className="group hidden cursor-pointer items-center gap-1.5 rounded-full border border-white/10 px-4 py-2 text-sm text-secondary transition-all duration-300 hover:border-primary/50 hover:text-primary md:inline-flex"
+            className="group hidden cursor-pointer items-center gap-1.5 rounded-full border border-white/10 px-4 py-2 text-sm text-secondary transition-all duration-300 hover:border-primary/50 hover:text-primary lg:inline-flex"
           >
             Let's talk
             <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -99,7 +99,7 @@ function Header() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((v) => !v)}
-            className="grid size-10 cursor-pointer place-items-center rounded-xl border border-white/10 text-secondary transition-colors duration-300 hover:border-primary/50 hover:text-primary md:hidden"
+            className="grid size-10 cursor-pointer place-items-center rounded-xl border border-white/10 text-secondary transition-colors duration-300 hover:border-primary/50 hover:text-primary lg:hidden"
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
@@ -113,7 +113,7 @@ function Header() {
         tabIndex={open ? 0 : -1}
         onClick={() => setOpen(false)}
         className={clsx(
-          "fixed inset-0 z-55 cursor-pointer bg-black/60 backdrop-blur-sm transition-opacity duration-300 md:hidden",
+          "fixed inset-0 z-55 cursor-pointer bg-black/60 backdrop-blur-sm transition-opacity duration-300 lg:hidden",
           open ? "opacity-100" : "pointer-events-none opacity-0",
         )}
       />
@@ -124,7 +124,7 @@ function Header() {
         aria-hidden={!open}
         inert={!open}
         className={clsx(
-          "fixed inset-y-0 right-0 z-60 flex w-[86%] max-w-sm flex-col border-l border-white/10 bg-surface/95 shadow-2xl backdrop-blur-xl transition-transform duration-500 ease-out-expo md:hidden",
+          "fixed inset-y-0 right-0 z-60 flex w-[86%] max-w-sm flex-col border-l border-white/10 bg-surface/95 shadow-2xl backdrop-blur-xl transition-transform duration-500 ease-out-expo lg:hidden",
           open ? "translate-x-0" : "translate-x-full",
         )}
       >

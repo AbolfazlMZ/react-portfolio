@@ -6,7 +6,9 @@ function PageHeader({ label, title, description }) {
           {label}
         </p>
       )}
-      <h1 className="text-4xl font-semibold tracking-tight md:text-6xl">{title}</h1>
+      <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
+        {title}
+      </h1>
       {description && (
         <p className="mt-5 max-w-xl text-base leading-relaxed text-secondary">
           {description}

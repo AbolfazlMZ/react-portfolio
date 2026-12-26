@@ -118,7 +118,7 @@ function Home() {
           </div>
 
           {/* Minimal hero visual */}
-          <div className="animate-fade-up relative hidden lg:block">
+          <div className="animate-fade-up relative mx-auto hidden w-full max-w-2xl md:block lg:mx-0 lg:max-w-none">
             <div className="pointer-events-none absolute -inset-10 rounded-full bg-primary/10 blur-3xl" />
 
             <div className="absolute -top-4 -right-3 z-10 inline-flex items-center gap-2 rounded-full border border-white/10 bg-background/80 px-3.5 py-1.5 text-xs text-secondary shadow-lg shadow-black/20 backdrop-blur-md">
